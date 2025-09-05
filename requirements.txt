@@ -1,0 +1,5 @@
+# No external libraries required (uses Python standard library)
+# Tested on Python 3.9+
+
+# If you later want to use richer email libraries, you can add:
+# yagmail==0.15.293
